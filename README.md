@@ -84,4 +84,4 @@ A curated list of awesome software for chrome extension.
 * [DotVPN](https://chrome.google.com/webstore/detail/dotvpn-%E2%80%94-a-better-way-to/kpiecbcckbofpmkkkdibbllpinceiihk) - Unblock Proxy. Browse Internet with Fast VPN for Chrome. Open blocked sites with our best free proxy for a virtual private network.
 * [SetupVPN - Lifetime Free VPN](https://chrome.google.com/webstore/detail/setupvpn-lifetime-free-vp/oofgbpoabipfcfjapgnbbjjaenockbdp) - Unblock any blocked website in your country, school or company. It's free and easy to use.
 * [goo.gl URL Shortener](https://chrome.google.com/webstore/detail/googl-url-shortener-unoff/iblijlcdoidgdpfknkckljiocdbnlagk) - Shorten url with goo.gl, the Google URL shortener, and share with many different service!
-
+* [WA Folders](https://wafolders.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=b1_outbox&utm_content=20261228-awesome-soft-chrome-extensions) - Organizes WhatsApp Web with folder tabs, color labels, search, chat export, and follow-up reminders. Free plan includes 10 folders and 10 exports a day; Pro is US$4.99 once; data stays in the browser.
